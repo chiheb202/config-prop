@@ -1,0 +1,9 @@
+build:
+  version: "3.0"
+customers:
+  message: "Welcome to iTeam cash bank-customer local GIT-L test APIS "
+  contactDetails:
+    name: "Brini Aziz - QA leader "
+    mail: "Brini@iteam-univ.tn"
+  oncallSupport:
+    - 40876543S
