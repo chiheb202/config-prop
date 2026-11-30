@@ -1,7 +1,7 @@
 build:
   version: "4.0"
 customers:
-  message: "Welcome to iTeam cash bank-customer local GIT-L  test APIS "
+  message: "Welcome to iTeam cash bank-customer  GIT   test APIS "
   contactDetails:
     name: "chiheb ben jeddou - Devops ingineer "
     mail: "chiheb.benjeddou@iteam-univ.tn"
